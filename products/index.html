@@ -40,6 +40,12 @@
 
         .highlight-box { background: #2c5f2d; color: white; padding: 2rem; border-radius: 10px; margin: 2rem 0; }
         .highlight-box h3 { color: #f4a261; margin-top: 0; }
+        .order-policy { margin-top: 2rem; }
+        .order-policy h3 { color: #2c5f2d; margin-top: 0; }
+        .order-policy p:last-child { margin-bottom: 0; }
+        .order-policy a { color: #28572c; text-underline-offset: 3px; }
+        .policy-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 1rem; }
+        .policy-options > div { background: #f2f7f2; border-radius: 10px; padding: 1.25rem; }
 
         .cta-section { background: #2c5f2d; color: white; padding: 3rem 0; text-align: center; }
         .btn { display: inline-block; padding: 12px 30px; background: #f4a261; color: #333; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 1rem; }
@@ -52,6 +58,40 @@
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6880789718761474" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="/assets/site-navigation.css?v=20261107">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "https://www.unifiedfarmblm.com/#farm",
+      "name": "Unified Farm BLM",
+      "url": "https://www.unifiedfarmblm.com/",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "@id": "https://www.unifiedfarmblm.com/products/#replacements",
+        "name": "Egg and chick replacements on arrival",
+        "merchantReturnLink": "https://www.unifiedfarmblm.com/products/#replacements",
+        "description": "For farm deliveries, we replace eggs that arrive broken and chicks that arrive dead. If you collect or arrange transport, we discuss replacements case by case."
+      },
+      "hasShippingService": {
+        "@type": "ShippingService",
+        "@id": "https://www.unifiedfarmblm.com/products/#delivery",
+        "name": "Farm delivery by arrangement from Mpigi",
+        "description": "Delivery depends on the destination. We quote the fee based on distance before you pay.",
+        "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+        "shippingConditions": {
+          "@type": "ShippingConditions",
+          "shippingOrigin": {
+            "@type": "DefinedRegion",
+            "addressCountry": "UG"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "UG"
+          }
+        }
+      }
+    }
+    </script>
 </head>
 <body>
     <header class="site-header"><nav class="site-nav" aria-label="Main navigation"><a class="site-brand" href="/">Unified Farm BLM</a><ul class="site-primary-links"><li><a href="/">Home</a></li><li><a href="/blog/">Guides</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/products/" aria-current="page">Farm products</a></li><li><a href="/about-us.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul><details class="site-menu"><summary>Menu</summary><ul class="site-menu-links"><li><a href="/">Home</a></li><li><a href="/blog/">Guides</a></li><li><a href="/tools/">Free tools</a></li><li><a href="/products/" aria-current="page">Farm products</a></li><li><a href="/about-us.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul></details></nav></header>
@@ -66,7 +106,7 @@
     <section class="products-section">
         <div class="container">
             <h2>What We Sell</h2>
-            <p>The products below are offered according to current farm availability. Ask us to confirm the bird type, age, quantity, health information, price and collection or delivery arrangements.</p>
+            <p>Collection from our farm in Mpigi is free. Delivery costs depend on distance. <a href="#delivery">See delivery and replacement details</a>.</p>
 
             <div class="product-grid">
                 <div class="product-card">
@@ -123,6 +163,24 @@
                     </div>
                 </div>
             </div>
+
+            <section class="order-policy" aria-labelledby="delivery">
+                <h2 id="delivery">Collection and delivery</h2>
+                <div class="policy-options">
+                    <div>
+                        <h3>Collect in Mpigi</h3>
+                        <p>There is no collection fee. Before you set off, confirm your order, the pickup time and directions with us.</p>
+                    </div>
+                    <div>
+                        <h3>Ask us to deliver</h3>
+                        <p>Tell us where you need your order delivered. We’ll confirm whether we can make the trip and quote a delivery fee based on distance before you pay.</p>
+                    </div>
+                </div>
+                <h2 id="replacements">Egg and chick replacements</h2>
+                <p><strong>When we deliver:</strong> We replace eggs that arrive broken and chicks that arrive dead.</p>
+                <p><strong>When you collect or arrange transport:</strong> If eggs arrive broken or chicks arrive dead, we’ll discuss what happened with you. We negotiate any replacement case by case. It is not automatic.</p>
+                <p>If there’s a problem, <a href="../contact.html#whatsapp">message us on WhatsApp</a> or <a href="mailto:info@unifiedfarmblm.com?subject=Egg%20or%20chick%20delivery">email the farm</a>. Tell us who handled the delivery and how many eggs or chicks were affected.</p>
+            </section>
 
             <div class="highlight-box">
                 <h3>How to Order</h3>
