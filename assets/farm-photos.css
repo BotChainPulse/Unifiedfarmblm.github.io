@@ -1,0 +1,39 @@
+/* Full-frame portraits from the Mpigi farm videos. */
+.farm-figure { margin: 0; min-width: 0; max-width: 21rem; }
+.farm-figure img { display: block; width: 100%; height: auto; border-radius: 8px; background: #e6ecdf; }
+.farm-figure figcaption { color: #465544; font-size: .94rem; line-height: 1.5; margin: .65rem 0 0; }
+.farm-pair, .farm-split { display: grid; align-items: start; gap: clamp(1.25rem, 4vw, 2.4rem); margin: 1.6rem auto 2.2rem; }
+.farm-pair { grid-template-columns: repeat(2, minmax(0, 18.5rem)); justify-content: center; }
+.farm-split { grid-template-columns: minmax(0, 1fr) minmax(12rem, 34%); }
+.farm-split > :first-child { min-width: 0; }
+.farm-split h2:first-child, .farm-split h3:first-child { margin-top: 0; }
+.farm-link { color: #215128; font-weight: 700; text-underline-offset: .17em; }
+.farm-kicker { color: #84501c; font: 700 .8rem/1.5 'Segoe UI', sans-serif; text-transform: uppercase; letter-spacing: .12em; margin: 0 0 .7rem; }
+.farm-notice { color: #382d1a; padding: 1.1rem 1.25rem; border-left: .28rem solid #c17a2b; background: #fff4dc; margin: 1.5rem 0; }
+.farm-notice p:last-child { margin-bottom: 0; }
+.farm-entry { margin: 0; background: #fffef9; color: #24352b; font: 1rem/1.72 'Segoe UI', Arial, sans-serif; }
+.farm-entry * { box-sizing: border-box; }
+.farm-entry a:not(.site-header a) { color: #21582d; text-underline-offset: .18em; }
+.farm-entry :focus-visible { outline: 3px solid #ad5c20; outline-offset: 4px; }
+.farm-entry main { width: min(94%, 61rem); margin: auto; padding: 2rem 1rem; }
+.farm-entry article { font-size: 1.09rem; }
+.farm-entry article p { margin: 0 0 1.1em; }
+.farm-entry h1, .farm-entry h2 { color: #183e26; font-family: Georgia, serif; text-wrap: pretty; }
+.farm-entry h1 { font-size: clamp(2.15rem, 4.5vw, 3.5rem); line-height: 1.08; letter-spacing: -.025em; margin: 0 0 1.25rem; }
+.farm-entry h2 { font-size: clamp(1.6rem, 3vw, 2rem); line-height: 1.2; margin: 1.8rem 0 1rem; }
+.farm-entry .farm-split { grid-template-columns: minmax(0, 1fr) minmax(14rem, 33%); }
+.farm-entry .farm-byline { font-size: .95rem; color: #536453; }
+.farm-entry .farm-text { max-width: 44rem; margin: 2rem auto; }
+.farm-entry .farm-divider { border-top: 1px solid #c6d3c4; padding-top: 2rem; }
+.farm-entry .farm-refs { font-size: .98rem; }
+.farm-entry ul { padding-inline-start: 1.3rem; }
+.farm-entry li { margin-bottom: .65rem; }
+.farm-entry footer { padding: 1.7rem 1rem; background: #edf2e8; text-align: center; }
+.farm-entry footer a { display: inline-block; margin: .3rem .6rem; }
+@media (max-width: 660px) {
+    .farm-pair, .farm-split, .farm-entry .farm-split { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+    .farm-figure { margin-inline: auto; width: min(100%, 19rem); }
+    .farm-entry main { width: 100%; padding: 1.25rem; }
+    .farm-entry article { font-size: 1.02rem; }
+    .farm-entry .farm-split { margin-top: 1.1rem; }
+}
